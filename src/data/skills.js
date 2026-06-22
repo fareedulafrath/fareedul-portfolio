@@ -1,0 +1,57 @@
+export const SKILLS_CATEGORIES = [
+  {
+    id: 'ai-ml',
+    title: 'AI & Machine Learning',
+    icon: '🧠',
+    color: '#6366F1',
+    skills: [
+      { name: 'Python', level: 90 },
+      { name: 'Machine Learning', level: 85 },
+      { name: 'Deep Learning', level: 85 },
+      { name: 'PyTorch', level: 85 },
+      { name: 'TensorFlow', level: 80 },
+      { name: 'Scikit-learn', level: 82 },
+    ],
+  },
+  {
+    id: 'cv',
+    title: 'Computer Vision',
+    icon: '👁️',
+    color: '#F59E0B',
+    skills: [
+      { name: 'OpenCV', level: 85 },
+      { name: 'YOLOv8', level: 85 },
+      { name: 'CNN Architecture', level: 87 },
+      { name: 'Image Processing', level: 82 },
+    ],
+  },
+  {
+    id: 'llm',
+    title: 'LLMs & GenAI',
+    icon: '🤖',
+    color: '#8B5CF6',
+    skills: [
+      { name: 'LLM Integration', level: 85 },
+      { name: 'RAG Systems', level: 80 },
+      { name: 'Prompt Engineering', level: 90 },
+      { name: 'AI Security', level: 90 },
+      { name: 'Fine-tuning (LoRA)', level: 75 },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend & Tools',
+    icon: '⚙️',
+    color: '#06B6D4',
+    skills: [
+      { name: 'FastAPI', level: 85 },
+      { name: 'MongoDB', level: 80 },
+      { name: 'REST APIs', level: 85 },
+      { name: 'Git & GitHub', level: 88 },
+      { name: 'AWS', level: 65 },
+      { name: 'SQL', level: 80 },
+      { name: 'Streamlit', level: 85 },
+      { name: 'Folium / Maps', level: 75 },
+    ],
+  },
+];
